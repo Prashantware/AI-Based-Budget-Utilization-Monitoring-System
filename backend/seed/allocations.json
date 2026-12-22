@@ -1,0 +1,16 @@
+{
+  "source": "Union Budget 2024-25 (Budget Estimates), Expenditure Budget - indiabudget.gov.in. Figures in Rs crore, rounded. Replace with the latest Budget figures / CGA monthly accounts if you need exact numbers.",
+  "departments": [
+    { "name": "Ministry of Defence", "code": "MOD", "allocated": 454773, "profile": 0.88 },
+    { "name": "Ministry of Road Transport and Highways", "code": "MORTH", "allocated": 278000, "profile": 1.32 },
+    { "name": "Ministry of Railways", "code": "RLY", "allocated": 255393, "profile": 0.95 },
+    { "name": "Ministry of Rural Development", "code": "MORD", "allocated": 177566, "profile": 0.90 },
+    { "name": "Ministry of Agriculture and Farmers Welfare", "code": "AGRI", "allocated": 151851, "profile": 0.80, "spike": true },
+    { "name": "Ministry of Home Affairs", "code": "MHA", "allocated": 150983, "profile": 0.92 },
+    { "name": "Ministry of Education", "code": "EDU", "allocated": 125638, "profile": 0.50 },
+    { "name": "Ministry of Communications", "code": "COMM", "allocated": 116342, "profile": 0.78 },
+    { "name": "Ministry of Jal Shakti", "code": "JAL", "allocated": 98419, "profile": 0.85, "stopDaysAgo": 60 },
+    { "name": "Ministry of Health and Family Welfare", "code": "MOHFW", "allocated": 90659, "profile": 0.42 },
+    { "name": "Ministry of Housing and Urban Affairs", "code": "MOHUA", "allocated": 82577, "profile": 1.45 }
+  ]
+}
